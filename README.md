@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Minh Tu Nguyen, AI engineer. I build sandboxes for AI coding agents and vision models that run on the edge.">
+  <img src="assets/hero-light.svg" width="100%" alt="Tu Nguyen, AI engineer. I build sandboxes for AI coding agents and vision models that run on the edge.">
 </picture>
 
 <p align="center">
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/minh-tu-nguyen-143414162/"><img src="https://img.shields.io/badge/LinkedIn-Minh%20Tu%20Nguyen-0a66c2?style=for-the-badge" alt="LinkedIn: Minh Tu Nguyen"></a>
+  <a href="https://www.linkedin.com/in/minh-tu-nguyen-143414162/"><img src="https://img.shields.io/badge/LinkedIn-Tu%20Nguyen-0a66c2?style=for-the-badge" alt="LinkedIn: Tu Nguyen"></a>
 </p>
 
 ### Now
