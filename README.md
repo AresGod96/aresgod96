@@ -4,16 +4,11 @@
 </picture>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
-    <img src="assets/languages-light.svg" alt="Languages: Python, TypeScript, C++, Bash">
-  </picture>
-  <a href="https://www.linkedin.com/in/minh-tu-nguyen-143414162/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg">
-      <img src="assets/linkedin-light.svg" alt="LinkedIn: Tu Nguyen">
-    </picture>
-  </a>
+  <a href="https://github.com/python/cpython"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/python-dark.svg"><img src="assets/chips/python-light.svg" alt="Python"></picture></a>
+  <a href="https://github.com/microsoft/TypeScript"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/typescript-dark.svg"><img src="assets/chips/typescript-light.svg" alt="TypeScript"></picture></a>
+  <a href="https://isocpp.org"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/cpp-dark.svg"><img src="assets/chips/cpp-light.svg" alt="C++"></picture></a>
+  <a href="https://www.gnu.org/software/bash/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/bash-dark.svg"><img src="assets/chips/bash-light.svg" alt="Bash"></picture></a>
+  <a href="https://www.linkedin.com/in/minh-tu-nguyen-143414162/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/linkedin-dark.svg"><img src="assets/chips/linkedin-light.svg" alt="LinkedIn: Tu Nguyen"></picture></a>
 </p>
 
 ### Now
@@ -44,17 +39,14 @@ I am an AI engineer at [mgm technology partners](https://www.mgm-tp.com). Most o
   </picture></a>
 </p>
 
-| Rank | Contest | Year |
-| :--- | :--- | :--- |
-| **1st** | SeoulTech ICT Algorithm and AI Programming Contest, 4 of 4 solved | 2021 |
-| **23rd** | ACM-ICPC Seoul Regional | 2019 |
-| **7th** | ACM-ICPC Korea Nationwide | 2018 |
-| **14th** | ACM-ICPC Korea Nationwide | 2017 |
-| **HM** | Vietnam National Olympiad in Informatics | 2014 |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/standings-dark.svg">
+  <img src="assets/standings-light.svg" width="100%" alt="Contest standings. 1st place with a gold medal, SeoulTech ICT Algorithm and AI Programming Contest, 2021, all 4 problems solved. 23rd place, ACM-ICPC Seoul Regional, 2019. 7th place with a medal, ACM-ICPC Korea Nationwide, 2018. 14th place, ACM-ICPC Korea Nationwide, 2017. Honorable Mention, Vietnam National Olympiad in Informatics, 2014.">
+</picture>
 
 ### Toolbox
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg">
-  <img src="assets/toolbox-light.svg" width="100%" alt="Toolbox. llm stack: Azure OpenAI, Anthropic, Hugging Face, LangGraph, vLLM, Ollama, Unsloth. agent harness: Claude Code, OpenCode, Everything Claude Code, RTK. mcp servers: Context7, Playwright MCP, Serena, GitHub MCP, GitNexus, Exa. vision edge: PyTorch, TensorFlow, Ultralytics, OpenCV, ONNX Runtime, TensorRT. platform: Node.js, Electron, React, FastAPI, Docker, Kubernetes, PostgreSQL, MongoDB, Milvus, Qdrant, Jenkins.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="Toolbox. llm stack: Azure OpenAI, Anthropic, Hugging Face, LangGraph, vLLM, Ollama, Unsloth. agent harness: Claude Code, OpenCode, Everything Claude Code, RTK. mcp servers: Context7, Playwright MCP, Serena, GitHub MCP, GitNexus, Exa. vision edge: PyTorch, TensorFlow, Ultralytics, OpenCV, ONNX Runtime, TensorRT. platform: Node.js, Electron, React, FastAPI, Docker, Kubernetes, PostgreSQL, MongoDB, Milvus, Qdrant, Jenkins.">
 </picture>
