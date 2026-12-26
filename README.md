@@ -23,7 +23,7 @@ I am an AI engineer at [mgm technology partners](https://www.mgm-tp.com). Most o
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/path-dark.svg">
-  <img src="assets/path-light.svg" width="100%" alt="2013 to 2021: competitive programming. 2021 to 2023: vision research and an M.Sc. at SeoulTech. 2023 to 2025: edge AI. 2025 to now: LLM agents.">
+  <img src="assets/path-light.svg" width="100%" alt="2016 to 2021: competitive programming. 2021 to 2023: vision research and an M.Sc. at SeoulTech. 2023 to 2025: edge AI. 2025 to now: LLM agents.">
 </picture>
 
 ### Scoreboard
