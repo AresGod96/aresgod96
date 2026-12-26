@@ -11,7 +11,7 @@
   <a href="https://www.linkedin.com/in/minh-tu-nguyen-143414162/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/linkedin-dark.svg"><img src="assets/chips/linkedin-light.svg" alt="LinkedIn: Tu Nguyen"></picture></a>
 </p>
 
-### Now
+### Intro
 
 I am an AI engineer at [mgm technology partners](https://www.mgm-tp.com). Most of my code lives in private repositories, so here is what it does.
 
